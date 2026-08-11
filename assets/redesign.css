@@ -13,5 +13,36 @@
 @media (max-width:980px){.main-nav{position:fixed;top:0;right:0;bottom:0;left:auto;width:min(360px,calc(100vw - 24px));max-width:360px;height:100dvh;min-height:100dvh;padding:96px 18px 30px;background:#fff;flex-direction:column;align-items:stretch;gap:4px;overflow-y:auto;overscroll-behavior:contain;box-shadow:-18px 0 45px rgba(0,0,0,.22);transform:translateX(110%);transition:transform .25s ease;z-index:1010}.main-nav a{padding:15px 14px;border-radius:10px;border-bottom:1px solid var(--line);font-size:16px}.nav-toggle{display:flex}.nav-backdrop{position:fixed;inset:0;background:rgba(3,13,22,.72);z-index:1005;opacity:0;visibility:hidden;display:block;transition:opacity .2s ease}.nav-open .main-nav{transform:translateX(0)}.nav-open .nav-backdrop{opacity:1;visibility:visible}.header-call span{display:none}.header-call{padding:11px}.split-intro,.two-col{grid-template-columns:1fr;gap:42px}.photo-stack{min-height:460px}.service-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:700px){.top-strip-inner{justify-content:center}.top-strip-inner span{display:none}.header-main{min-height:70px}.brand strong{font-size:15px}.brand small{font-size:9px}.hero{min-height:590px}.hero-overlay{background:linear-gradient(180deg,rgba(6,24,38,.72),rgba(6,24,38,.9))}.hero-content{padding:80px 0}.hero h1{font-size:clamp(37px,10vw,52px)}.hero-trust{display:none}.intro-section,.services-section,.why-section,.content-section,.gallery-section{padding:64px 0}.service-grid,.gallery-grid,.feature-panels{grid-template-columns:1fr}.feature-panel{grid-template-columns:120px 1fr}.feature-panel img{width:120px;height:110px}.content-callout{grid-template-columns:1fr}.photo-stack{min-height:390px}.photo-main{width:86%;height:330px}.photo-small{width:55%;height:180px}.cta-inner{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column}.container{width:min(var(--max),calc(100% - 28px))}}
 @media (max-width:390px){.brand small{display:none}.brand-mark{width:40px;height:32px}.header-call{display:none}.hero{min-height:610px}.hero-actions .btn{width:100%}.feature-panel{grid-template-columns:1fr}.feature-panel img{width:100%;height:190px}.main-nav{width:calc(100vw - 20px)}}
+.contact-section{padding:88px 0;background:var(--soft)}
+.contact-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:28px;align-items:start}
+.contact-info{min-width:0;padding:34px 8px 34px 0}
+.contact-info h2{font-size:clamp(32px,4vw,48px);color:var(--navy);margin-bottom:18px}
+.contact-info>p{color:var(--muted);font-size:17px;max-width:520px}
+.contact-details{display:grid;gap:16px;margin:28px 0}
+.contact-details div{display:grid;gap:3px}
+.contact-details strong{color:var(--navy);font-size:14px}
+.contact-details span,.contact-details a{color:var(--muted);font-size:15px}
+.contact-details a{font-weight:900;color:var(--blue)}
+.quote-form-card{min-width:0;max-width:100%;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.quote-form-wrap{width:100%;max-width:100%;min-width:0;overflow:hidden;border-radius:14px}
+.quote-form-wrap iframe{display:block;width:100%;max-width:100%;min-width:0;height:1700px;border:0;overflow:hidden}
+@media (max-width:980px){
+  .contact-grid{grid-template-columns:1fr;gap:28px}
+  .contact-info{padding:0}
+  .quote-form-card{width:100%}
+  .quote-form-wrap iframe{height:1400px}
+}
+@media (max-width:700px){
+  .contact-section{padding:64px 0}
+  .quote-form-card{padding:14px;border-radius:18px}
+  .quote-form-wrap{border-radius:12px}
+  .quote-form-wrap iframe{height:1700px}
+}
+@media (max-width:390px){
+  .quote-form-card{padding:10px}
+  .quote-form-wrap iframe{height:1800px}
+}
 .legacy-note{grid-column:1/-1;margin:0;color:var(--muted);font-size:13px}.legacy-phrase{padding:0 0 40px;text-align:center}.legacy-phrase span{display:inline-block;padding:7px 14px;border-radius:999px;background:#edf4f8;color:var(--navy);font-size:12px;font-weight:900}
 @media (max-width:900px){.feature-panels{grid-template-columns:1fr}}
+
+.contact-page-hero{min-height:420px}
